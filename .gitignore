@@ -1,0 +1,10 @@
+.DS_Store
+build/
+*.app/
+*.p12
+*.mobileprovision
+*.key
+*.pem
+*.log
+.env*
+__pycache__/

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Palette Switcher</string>
+	<key>CFBundleExecutable</key>
+	<string>PaletteSwitcher</string>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.evan960633-ops.palette-switcher</string>
+	<key>CFBundleName</key>
+	<string>Palette Switcher</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.3.1</string>
+	<key>CFBundleVersion</key>
+	<string>5</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>NSAccessibilityUsageDescription</key>
+	<string>仅在你点击应用主题时，操作 Codex 外观设置中的颜色模式和主题导入对话框。</string>
+</dict>
+</plist>

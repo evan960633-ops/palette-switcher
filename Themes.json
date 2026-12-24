@@ -1,0 +1,682 @@
+[
+  {
+    "name": "Tokyo Day",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#dfe1e8",
+      "#343b59",
+      "#2959aa",
+      "#587539",
+      "#8c4351",
+      "#5a4a78"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#2959aa\",\"contrast\":24,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#343b59\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#587539\",\"diffRemoved\":\"#8c4351\",\"skill\":\"#5a4a78\"},\"surface\":\"#dfe1e8\"},\"variant\":\"light\"}",
+    "rank": 0,
+    "id": "shaw-baobao/codex-themes/Tokyo Day",
+    "note": "代码高亮使用 ChatGPT"
+  },
+  {
+    "name": "Tokyo Night",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#24283b",
+      "#c0caf5",
+      "#7aa2f7",
+      "#9ece6a",
+      "#f7768e",
+      "#bb9af7"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"tokyo-night\",\"theme\":{\"accent\":\"#7aa2f7\",\"contrast\":52,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#c0caf5\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#9ece6a\",\"diffRemoved\":\"#f7768e\",\"skill\":\"#bb9af7\"},\"surface\":\"#24283b\"},\"variant\":\"dark\"}",
+    "rank": 0,
+    "id": "shaw-baobao/codex-themes/Tokyo Night",
+    "note": ""
+  },
+  {
+    "name": "Tokyo Night Dark",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "dark",
+    "c": [
+      "#1A1B26",
+      "#C0CAF5",
+      "#7AA2F7",
+      "#9ECE6A",
+      "#F7768E",
+      "#7AA2F7"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"dark\",\"theme\":{\"accent\":\"#7AA2F7\",\"contrast\":50,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#C0CAF5\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#9ECE6A\",\"diffRemoved\":\"#F7768E\",\"skill\":\"#7AA2F7\"},\"surface\":\"#1A1B26\"}}",
+    "rank": 0,
+    "id": "miniLV/Anthropic-codex-theme/Tokyo Night Dark",
+    "note": ""
+  },
+  {
+    "name": "Tokyo Night Light",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "light",
+    "c": [
+      "#E1E2E7",
+      "#343B59",
+      "#2E7DE9",
+      "#587539",
+      "#F52A65",
+      "#2E7DE9"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"light\",\"theme\":{\"accent\":\"#2E7DE9\",\"contrast\":20,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#343B59\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#587539\",\"diffRemoved\":\"#F52A65\",\"skill\":\"#2E7DE9\"},\"surface\":\"#E1E2E7\"}}",
+    "rank": 0,
+    "id": "miniLV/Anthropic-codex-theme/Tokyo Night Light",
+    "note": ""
+  },
+  {
+    "name": "Catppuccin Latte",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#e6e9ef",
+      "#4c4f69",
+      "#1e66f5",
+      "#40a02b",
+      "#d20f39",
+      "#8839ef"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"catppuccin\",\"theme\":{\"accent\":\"#1e66f5\",\"contrast\":22,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#4c4f69\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#40a02b\",\"diffRemoved\":\"#d20f39\",\"skill\":\"#8839ef\"},\"surface\":\"#e6e9ef\"},\"variant\":\"light\"}",
+    "rank": 1,
+    "id": "shaw-baobao/codex-themes/Catppuccin Latte",
+    "note": ""
+  },
+  {
+    "name": "Catppuccin Latte",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "light",
+    "c": [
+      "#EFF1F5",
+      "#4C4F69",
+      "#FE640B",
+      "#40A02B",
+      "#D20F39",
+      "#FE640B"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"light\",\"theme\":{\"accent\":\"#FE640B\",\"contrast\":20,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#4C4F69\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#40A02B\",\"diffRemoved\":\"#D20F39\",\"skill\":\"#FE640B\"},\"surface\":\"#EFF1F5\"}}",
+    "rank": 1,
+    "id": "miniLV/Anthropic-codex-theme/Catppuccin Latte",
+    "note": ""
+  },
+  {
+    "name": "Catppuccin Mocha",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#313244",
+      "#cdd6f4",
+      "#89b4fa",
+      "#a6e3a1",
+      "#f38ba8",
+      "#cba6f7"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"catppuccin\",\"theme\":{\"accent\":\"#89b4fa\",\"contrast\":46,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#cdd6f4\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#a6e3a1\",\"diffRemoved\":\"#f38ba8\",\"skill\":\"#cba6f7\"},\"surface\":\"#313244\"},\"variant\":\"dark\"}",
+    "rank": 1,
+    "id": "shaw-baobao/codex-themes/Catppuccin Mocha",
+    "note": ""
+  },
+  {
+    "name": "Catppuccin Mocha",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "dark",
+    "c": [
+      "#1E1E2E",
+      "#CDD6F4",
+      "#FAB387",
+      "#A6E3A1",
+      "#F38BA8",
+      "#FAB387"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"dark\",\"theme\":{\"accent\":\"#FAB387\",\"contrast\":45,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#CDD6F4\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#A6E3A1\",\"diffRemoved\":\"#F38BA8\",\"skill\":\"#FAB387\"},\"surface\":\"#1E1E2E\"}}",
+    "rank": 1,
+    "id": "miniLV/Anthropic-codex-theme/Catppuccin Mocha",
+    "note": ""
+  },
+  {
+    "name": "GitHub Dark",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#161b22",
+      "#c9d1d9",
+      "#58a6ff",
+      "#3fb950",
+      "#f85149",
+      "#a371f7"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"github\",\"theme\":{\"accent\":\"#58a6ff\",\"contrast\":40,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#c9d1d9\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#3fb950\",\"diffRemoved\":\"#f85149\",\"skill\":\"#a371f7\"},\"surface\":\"#161b22\"},\"variant\":\"dark\"}",
+    "rank": 2,
+    "id": "shaw-baobao/codex-themes/GitHub Dark",
+    "note": ""
+  },
+  {
+    "name": "GitHub Light",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#f6f8fa",
+      "#1f2328",
+      "#0969da",
+      "#1a7f37",
+      "#cf222e",
+      "#8250df"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"github\",\"theme\":{\"accent\":\"#0969da\",\"contrast\":18,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#1f2328\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#1a7f37\",\"diffRemoved\":\"#cf222e\",\"skill\":\"#8250df\"},\"surface\":\"#f6f8fa\"},\"variant\":\"light\"}",
+    "rank": 2,
+    "id": "shaw-baobao/codex-themes/GitHub Light",
+    "note": "代码高亮使用 GitHub"
+  },
+  {
+    "name": "One Dark",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#353b45",
+      "#abb2bf",
+      "#61afef",
+      "#98c379",
+      "#e06c75",
+      "#c678dd"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"one\",\"theme\":{\"accent\":\"#61afef\",\"contrast\":41,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#abb2bf\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#98c379\",\"diffRemoved\":\"#e06c75\",\"skill\":\"#c678dd\"},\"surface\":\"#353b45\"},\"variant\":\"dark\"}",
+    "rank": 3,
+    "id": "shaw-baobao/codex-themes/One Dark",
+    "note": "代码高亮使用 One"
+  },
+  {
+    "name": "One Dark",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "dark",
+    "c": [
+      "#282C34",
+      "#ABB2BF",
+      "#61AFEF",
+      "#98C379",
+      "#E06C75",
+      "#61AFEF"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"dark\",\"theme\":{\"accent\":\"#61AFEF\",\"contrast\":45,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#ABB2BF\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#98C379\",\"diffRemoved\":\"#E06C75\",\"skill\":\"#61AFEF\"},\"surface\":\"#282C34\"}}",
+    "rank": 3,
+    "id": "miniLV/Anthropic-codex-theme/One Dark",
+    "note": ""
+  },
+  {
+    "name": "Everforest Dark",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#374145",
+      "#d3c6aa",
+      "#a7c080",
+      "#a7c080",
+      "#e67e80",
+      "#d699b6"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"everforest\",\"theme\":{\"accent\":\"#a7c080\",\"contrast\":44,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#d3c6aa\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#a7c080\",\"diffRemoved\":\"#e67e80\",\"skill\":\"#d699b6\"},\"surface\":\"#374145\"},\"variant\":\"dark\"}",
+    "rank": 4,
+    "id": "shaw-baobao/codex-themes/Everforest Dark",
+    "note": ""
+  },
+  {
+    "name": "Everforest Light",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#f4f0d9",
+      "#5c6a72",
+      "#93b259",
+      "#8da101",
+      "#f85552",
+      "#df69ba"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"everforest\",\"theme\":{\"accent\":\"#93b259\",\"contrast\":26,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#5c6a72\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#8da101\",\"diffRemoved\":\"#f85552\",\"skill\":\"#df69ba\"},\"surface\":\"#f4f0d9\"},\"variant\":\"light\"}",
+    "rank": 4,
+    "id": "shaw-baobao/codex-themes/Everforest Light",
+    "note": ""
+  },
+  {
+    "name": "Nord",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#3b4252",
+      "#eceff4",
+      "#88c0d0",
+      "#a3be8c",
+      "#bf616a",
+      "#b48ead"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"nord\",\"theme\":{\"accent\":\"#88c0d0\",\"contrast\":43,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#eceff4\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#a3be8c\",\"diffRemoved\":\"#bf616a\",\"skill\":\"#b48ead\"},\"surface\":\"#3b4252\"},\"variant\":\"dark\"}",
+    "rank": 5,
+    "id": "shaw-baobao/codex-themes/Nord",
+    "note": ""
+  },
+  {
+    "name": "Nord Dark",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "dark",
+    "c": [
+      "#2E3440",
+      "#D8DEE9",
+      "#88C0D0",
+      "#A3BE8C",
+      "#BF616A",
+      "#88C0D0"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"dark\",\"theme\":{\"accent\":\"#88C0D0\",\"contrast\":40,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#D8DEE9\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#A3BE8C\",\"diffRemoved\":\"#BF616A\",\"skill\":\"#88C0D0\"},\"surface\":\"#2E3440\"}}",
+    "rank": 5,
+    "id": "miniLV/Anthropic-codex-theme/Nord Dark",
+    "note": ""
+  },
+  {
+    "name": "Nord Light",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "light",
+    "c": [
+      "#ECEFF4",
+      "#2E3440",
+      "#5E81AC",
+      "#A3BE8C",
+      "#BF616A",
+      "#5E81AC"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"light\",\"theme\":{\"accent\":\"#5E81AC\",\"contrast\":18,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#2E3440\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#A3BE8C\",\"diffRemoved\":\"#BF616A\",\"skill\":\"#5E81AC\"},\"surface\":\"#ECEFF4\"}}",
+    "rank": 5,
+    "id": "miniLV/Anthropic-codex-theme/Nord Light",
+    "note": ""
+  },
+  {
+    "name": "Rosé Pine",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#26233a",
+      "#e0def4",
+      "#c4a7e7",
+      "#9ccfd8",
+      "#eb6f92",
+      "#c4a7e7"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"rose-pine\",\"theme\":{\"accent\":\"#c4a7e7\",\"contrast\":44,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#e0def4\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#9ccfd8\",\"diffRemoved\":\"#eb6f92\",\"skill\":\"#c4a7e7\"},\"surface\":\"#26233a\"},\"variant\":\"dark\"}",
+    "rank": 6,
+    "id": "shaw-baobao/codex-themes/Rosé Pine",
+    "note": ""
+  },
+  {
+    "name": "Rosé Pine Dawn",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#fffaf3",
+      "#575279",
+      "#d7827e",
+      "#56949f",
+      "#b4637a",
+      "#907aa9"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"rose-pine\",\"theme\":{\"accent\":\"#d7827e\",\"contrast\":18,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#575279\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#56949f\",\"diffRemoved\":\"#b4637a\",\"skill\":\"#907aa9\"},\"surface\":\"#fffaf3\"},\"variant\":\"light\"}",
+    "rank": 6,
+    "id": "shaw-baobao/codex-themes/Rosé Pine Dawn",
+    "note": ""
+  },
+  {
+    "name": "Solarized Dark",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#073642",
+      "#839496",
+      "#268bd2",
+      "#859900",
+      "#dc322f",
+      "#6c71c4"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"solarized\",\"theme\":{\"accent\":\"#268bd2\",\"contrast\":36,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#839496\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#859900\",\"diffRemoved\":\"#dc322f\",\"skill\":\"#6c71c4\"},\"surface\":\"#073642\"},\"variant\":\"dark\"}",
+    "rank": 7,
+    "id": "shaw-baobao/codex-themes/Solarized Dark",
+    "note": ""
+  },
+  {
+    "name": "Solarized Light",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#eee8d5",
+      "#586e75",
+      "#268bd2",
+      "#859900",
+      "#dc322f",
+      "#6c71c4"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"solarized\",\"theme\":{\"accent\":\"#268bd2\",\"contrast\":22,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#586e75\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#859900\",\"diffRemoved\":\"#dc322f\",\"skill\":\"#6c71c4\"},\"surface\":\"#eee8d5\"},\"variant\":\"light\"}",
+    "rank": 7,
+    "id": "shaw-baobao/codex-themes/Solarized Light",
+    "note": ""
+  },
+  {
+    "name": "Gruvbox Dark",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#3c3836",
+      "#ebdbb2",
+      "#d79921",
+      "#98971a",
+      "#cc241d",
+      "#b16286"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"gruvbox\",\"theme\":{\"accent\":\"#d79921\",\"contrast\":61,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#ebdbb2\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#98971a\",\"diffRemoved\":\"#cc241d\",\"skill\":\"#b16286\"},\"surface\":\"#3c3836\"},\"variant\":\"dark\"}",
+    "rank": 8,
+    "id": "shaw-baobao/codex-themes/Gruvbox Dark",
+    "note": ""
+  },
+  {
+    "name": "Gruvbox Dark",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "dark",
+    "c": [
+      "#282828",
+      "#EBDBB2",
+      "#FE8019",
+      "#B8BB26",
+      "#FB4934",
+      "#FE8019"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"dark\",\"theme\":{\"accent\":\"#FE8019\",\"contrast\":45,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#EBDBB2\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#B8BB26\",\"diffRemoved\":\"#FB4934\",\"skill\":\"#FE8019\"},\"surface\":\"#282828\"}}",
+    "rank": 8,
+    "id": "miniLV/Anthropic-codex-theme/Gruvbox Dark",
+    "note": ""
+  },
+  {
+    "name": "Gruvbox Light",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#ebdbb2",
+      "#3c3836",
+      "#d79921",
+      "#98971a",
+      "#cc241d",
+      "#b16286"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"gruvbox\",\"theme\":{\"accent\":\"#d79921\",\"contrast\":34,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#3c3836\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#98971a\",\"diffRemoved\":\"#cc241d\",\"skill\":\"#b16286\"},\"surface\":\"#ebdbb2\"},\"variant\":\"light\"}",
+    "rank": 8,
+    "id": "shaw-baobao/codex-themes/Gruvbox Light",
+    "note": ""
+  },
+  {
+    "name": "Gruvbox Light",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "light",
+    "c": [
+      "#FBF1C7",
+      "#3C3836",
+      "#D65D0E",
+      "#79740E",
+      "#CC241D",
+      "#D65D0E"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"light\",\"theme\":{\"accent\":\"#D65D0E\",\"contrast\":22,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#3C3836\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#79740E\",\"diffRemoved\":\"#CC241D\",\"skill\":\"#D65D0E\"},\"surface\":\"#FBF1C7\"}}",
+    "rank": 8,
+    "id": "miniLV/Anthropic-codex-theme/Gruvbox Light",
+    "note": ""
+  },
+  {
+    "name": "Dracula",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#44475a",
+      "#f8f8f2",
+      "#bd93f9",
+      "#50fa7b",
+      "#ff5555",
+      "#bd93f9"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"dracula\",\"theme\":{\"accent\":\"#bd93f9\",\"contrast\":55,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#f8f8f2\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#50fa7b\",\"diffRemoved\":\"#ff5555\",\"skill\":\"#bd93f9\"},\"surface\":\"#44475a\"},\"variant\":\"dark\"}",
+    "rank": 9,
+    "id": "shaw-baobao/codex-themes/Dracula",
+    "note": ""
+  },
+  {
+    "name": "Claude Desktop Dark",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "dark",
+    "c": [
+      "#1E1D1B",
+      "#E8E4DC",
+      "#CA7554",
+      "#7FA84A",
+      "#C37967",
+      "#CA7554"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"dark\",\"theme\":{\"accent\":\"#CA7554\",\"contrast\":55,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#E8E4DC\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#7FA84A\",\"diffRemoved\":\"#C37967\",\"skill\":\"#CA7554\"},\"surface\":\"#1E1D1B\"}}",
+    "rank": 10,
+    "id": "miniLV/Anthropic-codex-theme/Claude Desktop Dark",
+    "note": ""
+  },
+  {
+    "name": "Claude Desktop Light",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "light",
+    "c": [
+      "#F8F6F1",
+      "#38342E",
+      "#CA7554",
+      "#739245",
+      "#C37967",
+      "#CA7554"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"light\",\"theme\":{\"accent\":\"#CA7554\",\"contrast\":25,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#38342E\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#739245\",\"diffRemoved\":\"#C37967\",\"skill\":\"#CA7554\"},\"surface\":\"#F8F6F1\"}}",
+    "rank": 10,
+    "id": "miniLV/Anthropic-codex-theme/Claude Desktop Light",
+    "note": ""
+  },
+  {
+    "name": "Silver Noir",
+    "src": "NeverStopDreamingWang/codex-silver-noir-theme",
+    "mode": "dark",
+    "c": [
+      "#0B0D0E",
+      "#F2EAD9",
+      "#D8BA72",
+      "#40C977",
+      "#FA423E",
+      "#D8BA72"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#D8BA72\",\"contrast\":68,\"fonts\":{\"code\":\"Cascadia Code\",\"ui\":\"Microsoft YaHei UI\"},\"ink\":\"#F2EAD9\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#40C977\",\"diffRemoved\":\"#FA423E\",\"skill\":\"#D8BA72\"},\"surface\":\"#0B0D0E\"},\"variant\":\"dark\"}",
+    "rank": 11,
+    "id": "NeverStopDreamingWang/codex-silver-noir-theme/Silver Noir",
+    "note": ""
+  },
+  {
+    "name": "Absolutely Light",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#ffffff",
+      "#2d2d2b",
+      "#cc7d5e",
+      "#2f9e44",
+      "#e03131",
+      "#a75d44"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"absolutely\",\"theme\":{\"accent\":\"#cc7d5e\",\"contrast\":45,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#2d2d2b\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#2f9e44\",\"diffRemoved\":\"#e03131\",\"skill\":\"#a75d44\"},\"surface\":\"#ffffff\"},\"variant\":\"light\"}",
+    "rank": 99,
+    "id": "shaw-baobao/codex-themes/Absolutely Light",
+    "note": ""
+  },
+  {
+    "name": "Ayu Dark",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#171b24",
+      "#e6e1cf",
+      "#ffb454",
+      "#7fd962",
+      "#f26d78",
+      "#d2a6ff"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"ayu\",\"theme\":{\"accent\":\"#ffb454\",\"contrast\":47,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#e6e1cf\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#7fd962\",\"diffRemoved\":\"#f26d78\",\"skill\":\"#d2a6ff\"},\"surface\":\"#171b24\"},\"variant\":\"dark\"}",
+    "rank": 99,
+    "id": "shaw-baobao/codex-themes/Ayu Dark",
+    "note": ""
+  },
+  {
+    "name": "Ayu Light",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#ffffff",
+      "#5c6166",
+      "#f29718",
+      "#6cbf43",
+      "#f07171",
+      "#399ee6"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#f29718\",\"contrast\":20,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#5c6166\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#6cbf43\",\"diffRemoved\":\"#f07171\",\"skill\":\"#399ee6\"},\"surface\":\"#ffffff\"},\"variant\":\"light\"}",
+    "rank": 99,
+    "id": "shaw-baobao/codex-themes/Ayu Light",
+    "note": "代码高亮使用 ChatGPT"
+  },
+  {
+    "name": "Codex Dark",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#2d2d2b",
+      "#ffffff",
+      "#339cff",
+      "#34c759",
+      "#ff5f57",
+      "#7c8cff"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#339cff\",\"contrast\":45,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#ffffff\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#34c759\",\"diffRemoved\":\"#ff5f57\",\"skill\":\"#7c8cff\"},\"surface\":\"#2d2d2b\"},\"variant\":\"dark\"}",
+    "rank": 99,
+    "id": "shaw-baobao/codex-themes/Codex Dark",
+    "note": ""
+  },
+  {
+    "name": "Codex Default Dark Backup",
+    "src": "NeverStopDreamingWang/codex-silver-noir-theme",
+    "mode": "dark",
+    "c": [
+      "#181818",
+      "#FFFFFF",
+      "#339CFF",
+      "#40C977",
+      "#FA423E",
+      "#AD7BF9"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#339CFF\",\"contrast\":60,\"fonts\":{\"code\":null,\"ui\":null},\"ink\":\"#FFFFFF\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#40C977\",\"diffRemoved\":\"#FA423E\",\"skill\":\"#AD7BF9\"},\"surface\":\"#181818\"},\"variant\":\"dark\"}",
+    "rank": 99,
+    "id": "NeverStopDreamingWang/codex-silver-noir-theme/Codex Default Dark Backup",
+    "note": ""
+  },
+  {
+    "name": "Material Lighter",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "light",
+    "c": [
+      "#ffffff",
+      "#546e7a",
+      "#7c4dff",
+      "#91b859",
+      "#ff5370",
+      "#c792ea"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"material\",\"theme\":{\"accent\":\"#7c4dff\",\"contrast\":18,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#546e7a\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#91b859\",\"diffRemoved\":\"#ff5370\",\"skill\":\"#c792ea\"},\"surface\":\"#ffffff\"},\"variant\":\"light\"}",
+    "rank": 99,
+    "id": "shaw-baobao/codex-themes/Material Lighter",
+    "note": ""
+  },
+  {
+    "name": "Material Ocean",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#2e3c43",
+      "#eeffff",
+      "#82aaff",
+      "#c3e88d",
+      "#f07178",
+      "#c792ea"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"material\",\"theme\":{\"accent\":\"#82aaff\",\"contrast\":46,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#eeffff\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#c3e88d\",\"diffRemoved\":\"#f07178\",\"skill\":\"#c792ea\"},\"surface\":\"#2e3c43\"},\"variant\":\"dark\"}",
+    "rank": 99,
+    "id": "shaw-baobao/codex-themes/Material Ocean",
+    "note": ""
+  },
+  {
+    "name": "Monokai",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#3e3d32",
+      "#f8f8f2",
+      "#fd971f",
+      "#a6e22e",
+      "#f92672",
+      "#ae81ff"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"monokai\",\"theme\":{\"accent\":\"#fd971f\",\"contrast\":56,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#f8f8f2\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#a6e22e\",\"diffRemoved\":\"#f92672\",\"skill\":\"#ae81ff\"},\"surface\":\"#3e3d32\"},\"variant\":\"dark\"}",
+    "rank": 99,
+    "id": "shaw-baobao/codex-themes/Monokai",
+    "note": ""
+  },
+  {
+    "name": "Night Owl",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#1d3b53",
+      "#d6deeb",
+      "#82aaff",
+      "#22da6e",
+      "#ef5350",
+      "#c792ea"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"night-owl\",\"theme\":{\"accent\":\"#82aaff\",\"contrast\":48,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#d6deeb\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#22da6e\",\"diffRemoved\":\"#ef5350\",\"skill\":\"#c792ea\"},\"surface\":\"#1d3b53\"},\"variant\":\"dark\"}",
+    "rank": 99,
+    "id": "shaw-baobao/codex-themes/Night Owl",
+    "note": ""
+  },
+  {
+    "name": "One Light",
+    "src": "miniLV/Anthropic-codex-theme",
+    "mode": "light",
+    "c": [
+      "#FAFAFA",
+      "#383A42",
+      "#4078F2",
+      "#50A14F",
+      "#E45649",
+      "#4078F2"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"variant\":\"light\",\"theme\":{\"accent\":\"#4078F2\",\"contrast\":15,\"fonts\":{\"code\":\"\\\"JetBrains Mono\\\", ui-monospace, \\\"SFMono-Regular\\\", \\\"Cascadia Mono\\\", Menlo, Consolas, monospace\",\"ui\":\"\\\"DM Sans\\\", system-ui, -apple-system, BlinkMacSystemFont, \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, sans-serif\"},\"ink\":\"#383A42\",\"opaqueWindows\":true,\"semanticColors\":{\"diffAdded\":\"#50A14F\",\"diffRemoved\":\"#E45649\",\"skill\":\"#4078F2\"},\"surface\":\"#FAFAFA\"}}",
+    "rank": 99,
+    "id": "miniLV/Anthropic-codex-theme/One Light",
+    "note": ""
+  },
+  {
+    "name": "Poimandres",
+    "src": "shaw-baobao/codex-themes",
+    "mode": "dark",
+    "c": [
+      "#303340",
+      "#e4f0fb",
+      "#add7ff",
+      "#5de4c7",
+      "#d0679d",
+      "#fae4fc"
+    ],
+    "code": "codex-theme-v1:{\"codeThemeId\":\"codex\",\"theme\":{\"accent\":\"#add7ff\",\"contrast\":45,\"fonts\":{\"ui\":\"SF Pro Text\",\"code\":\"SF Mono\"},\"ink\":\"#e4f0fb\",\"opaqueWindows\":false,\"semanticColors\":{\"diffAdded\":\"#5de4c7\",\"diffRemoved\":\"#d0679d\",\"skill\":\"#fae4fc\"},\"surface\":\"#303340\"},\"variant\":\"dark\"}",
+    "rank": 99,
+    "id": "shaw-baobao/codex-themes/Poimandres",
+    "note": "代码高亮使用 ChatGPT"
+  }
+]
